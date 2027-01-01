@@ -57,7 +57,7 @@
     "postcss": "8.5.23",
     "postcss-cli": "11.0.1",
     "prettier": "3.10.3",
-    "sst": "4.17.1",
+    "sst": "4.17.2",
     "ts-node": "10.9.2",
     "typescript": "5.9.3",
     "vite": "8.4.4",
